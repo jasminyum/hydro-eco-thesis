@@ -1,0 +1,85 @@
+# Local secrets. Never commit a filled environment file.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*firebase*.json
+*serviceAccount*.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Root entries are local working material unless re-enabled below.
+# Measurement archives, screenshots, trained weights, and service
+# configs therefore stay on disk and out of git.
+/*
+!/.gitignore
+!/.env.example
+!/README.md
+!/requirements.txt
+!/src/
+!/docs/
+!/scripts/
+!/data/
+
+# Raw operational and market extracts, including files dropped
+# under an otherwise public directory.
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.zip
+*.7z
+*.rar
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.pickle
+*.log
+*.txt
+!requirements.txt
+!data/sample/*.csv
+
+# Figures from private runs
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+
+# Demo artifacts
+outputs/
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+~$*
