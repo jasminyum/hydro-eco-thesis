@@ -119,15 +119,13 @@ python scripts/run_demo.py --export-samples
 ```
 ## Screenshots
 
-<img width="1919" height="944" alt="Ekran görüntüsü 2026-12-07 021035" src="https://github.com/user-attachments/assets/15589092-fdf1-4f33-8f38-74065884ec71" />
+<img width="1919" height="947" alt="757921984-9d218855-1a30-4a90-a7d6-45b1439a9bfc" src="https://github.com/user-attachments/assets/b1089201-9af7-4557-9166-64d34854803b" />
 
-<img width="1919" height="957" alt="Ekran görüntüsü 2026-09-08 151834" src="https://github.com/user-attachments/assets/a1a7af25-30b7-4aab-b78e-a3a8d40c28a0" />
+<img width="1919" height="957" alt="757921940-a1a7af25-30b7-4aab-b78e-a3a8d40c28a0" src="https://github.com/user-attachments/assets/f81368b9-029d-4c2d-8838-856644158230" />
 
-<img width="1919" height="947" alt="Ekran görüntüsü 2026-12-07 020226" src="https://github.com/user-attachments/assets/9d218855-1a30-4a90-a7d6-45b1439a9bfc" />
+<img width="1905" height="932" alt="757921966-6a1a7e6c-6201-4f75-b724-c4d61b2c009c" src="https://github.com/user-attachments/assets/7f817d0b-1b7f-4ac5-ae64-1d81cd7b51d4" />
 
-<img width="1905" height="932" alt="Ekran görüntüsü 2026-10-05 215025" src="https://github.com/user-attachments/assets/6a1a7e6c-6201-4f75-b724-c4d61b2c009c" />
-
-<img width="1919" height="924" alt="Ekran görüntüsü 2026-09-09 121846" src="https://github.com/user-attachments/assets/aa71a49a-563b-4536-9ebf-83b052cfcdcc" />
+<img width="1919" height="924" alt="757921959-aa71a49a-563b-4536-9ebf-83b052cfcdcc" src="https://github.com/user-attachments/assets/579b2665-88e0-4b65-93d2-12b03c70b758" />
 
 ## Private data
 
