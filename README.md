@@ -117,6 +117,17 @@ Regenerate the committed sample files (fixed seed, 21 days):
 ```bash
 python scripts/run_demo.py --export-samples
 ```
+## Screenshots
+
+<img width="1919" height="944" alt="Ekran görüntüsü 2026-12-07 021035" src="https://github.com/user-attachments/assets/15589092-fdf1-4f33-8f38-74065884ec71" />
+
+<img width="1919" height="957" alt="Ekran görüntüsü 2026-09-08 151834" src="https://github.com/user-attachments/assets/a1a7af25-30b7-4aab-b78e-a3a8d40c28a0" />
+
+<img width="1919" height="947" alt="Ekran görüntüsü 2026-12-07 020226" src="https://github.com/user-attachments/assets/9d218855-1a30-4a90-a7d6-45b1439a9bfc" />
+
+<img width="1905" height="932" alt="Ekran görüntüsü 2026-10-05 215025" src="https://github.com/user-attachments/assets/6a1a7e6c-6201-4f75-b724-c4d61b2c009c" />
+
+<img width="1919" height="924" alt="Ekran görüntüsü 2026-09-09 121846" src="https://github.com/user-attachments/assets/aa71a49a-563b-4536-9ebf-83b052cfcdcc" />
 
 ## Private data
 
@@ -141,3 +152,20 @@ shifts release toward higher published prices without violating the pool, the
 ramp, or a minimum release. Because the plan is scored on realised inflow, the
 reported revenue includes imbalance outside a ±3 percent band rather than
 assuming the forecast comes true.
+
+## Results
+
+<img width="4954" height="1658" alt="fig9_xai_ozellik_onemi" src="https://github.com/user-attachments/assets/2d2c2af3-051f-48ef-8d48-62065ca8223e" />
+
+<img width="4044" height="2953" alt="fig8_canli_72s_operasyon_takibi" src="https://github.com/user-attachments/assets/2e7e6ca4-b278-4fe9-81f5-a5fc58d676c8" />
+
+<img width="4048" height="2836" alt="fig5_finansal_optimizasyon_simulasyonu" src="https://github.com/user-attachments/assets/bd987dc2-b3e0-41a2-9f0f-626d7f4155f0" />
+
+<img width="3389" height="2619" alt="fig9_dss_operation" src="https://github.com/user-attachments/assets/6752f0c9-bd07-4fb3-93d1-ff541e544149" />
+
+<img width="2368" height="1773" alt="fig8_epias_feature_imp" src="https://github.com/user-attachments/assets/d08c45f1-9cb9-4246-ad7a-373c146719b1" />
+
+<img width="2369" height="1771" alt="fig7_hes_feature_imp" src="https://github.com/user-attachments/assets/dfe19f54-5060-4c83-a772-400599533887" />
+
+<img width="3569" height="2139" alt="fig1_hes_actual_vs_pred" src="https://github.com/user-attachments/assets/fef9e7b5-e905-48b2-b61f-ae266b1c140d" />
+
